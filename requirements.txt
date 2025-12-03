@@ -1,0 +1,26 @@
+# PyTorch (Apple Silicon)
+torch==2.2.2
+torchaudio==2.2.2
+torchvision==0.17.2
+
+# CLAP Model (LAION-CLAP)
+laion-clap==1.1.6
+
+# Audio processing
+numpy==1.23.5
+soundfile==0.12.1
+librosa==0.10.1   # optional but okay
+
+# GUI (macOS ARM stable)
+PyQt6==6.5.2
+
+# Metadata handling
+mutagen==1.47.0
+
+# Utilities
+tqdm==4.66.2
+requests==2.31.0
+
+# Packaging
+pyinstaller==6.3.0
+

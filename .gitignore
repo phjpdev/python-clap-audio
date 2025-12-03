@@ -1,0 +1,62 @@
+venv# ---------------------------------------
+# Python
+# ---------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.tmp
+*.log
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Pip / Poetry / Conda
+pip-wheel-metadata/
+poetry.lock
+poetry.toml
+.conda/
+*.egg-info/
+.eggs/
+
+# ---------------------------------------
+# PyInstaller build artifacts
+# ---------------------------------------
+/build/
+/dist/
+*.spec
+
+# macOS .app temporary builds
+*.app/
+*.dmg
+
+# ---------------------------------------
+# OS-specific files
+# ---------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# macOS folder attributes
+Icon?
+._*
+
+# Thumbnails
+ehthumbs.db
+Thumbs.db
+
+# ---------------------------------------
+# IDE / editor files
+# ---------------------------------------
+.vscode/
+.idea/
+*.iml
+
+# ---------------------------------------
+# Qt / PyQt build junk
+# ---------------------------------------
+*.qmlc
+*.jsc
